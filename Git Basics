@@ -1,0 +1,8 @@
+Key Concepts
+
+Repository/Repo: projects tracked by Git
+Staging: Choose which changed to save
+Commit: A saved snapshot of your code
+Push: Upload your commits to GitHub; back up code online
+Pull: Download changes from GitHub; get updates when working with others
+Clone: Copy a project from GitHub
